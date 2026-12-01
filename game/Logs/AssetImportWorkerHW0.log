@@ -1,0 +1,868 @@
+Built from '6000.6/staging' branch; Version is '6000.6.11f1 (34837772f4f8) revision 3441527'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Education' Language: 'en' Physical Memory: 15817 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-01T18:30:01Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW0
+-projectPath
+C:/Users/28joyowe/group game
+-logFile
+Logs/AssetImportWorkerHW0.log
+-srvPort
+56590
+-parentPid
+18712
+-analyticsCloudUserId
+anonymous
+-analyticsCloudProjectId
+87c5650c-38c6-407d-8750-8d654c8513ad
+-analyticsLocalProjectId
+8e4cd34795d09e34296f43e19c7e988f
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+8633e8464b649f93bef7a3c40ad13df7ffb887d0
+-cbmMachineId
+lMgqEskFb6RHMeaNEPE4kLbZe5g=
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+6
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/28joyowe/group game
+C:/Users/28joyowe/group game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [42520]  Target information:
+
+Player connection [42520]  * "[IP] 172.16.6.6 [Port] 0 [Flags] 2 [Guid] 346016793 [EditorId] 346016793 [Version] 1048832 [Id] WindowsEditor(7,T3531-28JOYOWE) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [42520] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [42520] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 6
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Refreshing native plugins compatible for Editor in 98.72 ms, found 5 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/28joyowe/group game/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        Intel(R) Graphics (ID=0x7d45)
+    Vendor:          Intel
+    VRAM:            9015 MB
+    App VRAM Budget: 8309 MB
+    Driver:          32.0.101.8332
+    Unified Memory Architecture
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56472
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.015588 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in 10.974 seconds
+Domain Reload Profiling: 59845ms
+	BeginReloadAssembly (3099ms)
+		CreateAndSetChildDomain (4ms)
+	RebuildCommonClasses (110ms)
+	RebuildNativeTypeToScriptingClass (715ms)
+	initialDomainReloadingComplete (1462ms)
+	LoadAllAssembliesAndSetupDomain (43477ms)
+		LoadAssemblies (3004ms)
+		TypeCache.Refresh (39332ms)
+			TypeCache.ScanAssembly (38394ms)
+		AnalyzeDomain (3ms)
+	FinalizeReload (10983ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (11ms)
+			InitializePlatformSupportModulesInManaged (13ms)
+			BeforeProcessingInitializeOnLoad (750ms)
+			ProcessInitializeOnLoadAttributes (1062ms)
+			ProcessInitializeOnLoadMethodAttributes (8483ms)
+			EditorAssembliesLoaded (22ms)
+Initializing Unity extensions:
+[Licensing::Module] Connecting to the Unity Licensing Client...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-28joyowe" at "2026-12-01T18:31:16.8279428Z"
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.19.0'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-28joyowe"
+[Licensing::IpcConnector] LicenseClient-28joyowe channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-28joyowe-1.19.0" at "2026-12-01T18:31:29.3781713Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 49188, path: "C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              e38e3f2583ba4aa898b6b319c8b0ec21
+  Correlation Id:          804199a0d9236706d60ca2f795715b32
+  External correlation Id: 610310782337084749
+  Machine Id:              lMgqEskFb6RHMeaNEPE4kLbZe5g=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-28joyowe-1.19.0" (connect: 0.00s, validation: 0.01s, handshake: 0.15s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-28joyowe-1.19.0-notifications" at "2026-12-01T18:31:29.5379991Z"
+[Licensing::Module] The re-connection attempt was successful.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2475876660000-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 38.14 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  8.090 seconds
+Domain Reload Profiling: 21365ms
+	BeginReloadAssembly (2920ms)
+		DisableScriptedObjects (326ms)
+		CreateAndSetChildDomain (195ms)
+	RebuildCommonClasses (86ms)
+	RebuildNativeTypeToScriptingClass (109ms)
+	initialDomainReloadingComplete (1056ms)
+	LoadAllAssembliesAndSetupDomain (9099ms)
+		LoadAssemblies (5722ms)
+		TypeCache.Refresh (3458ms)
+			TypeCache.ScanAssembly (3184ms)
+		AnalyzeDomain (478ms)
+			BuildScriptInfoCaches (441ms)
+			ResolveRequiredComponents (25ms)
+	FinalizeReload (8096ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (13ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (1232ms)
+			ProcessInitializeOnLoadAttributes (3632ms)
+			ProcessInitializeOnLoadMethodAttributes (1790ms)
+			AfterProcessingInitializeOnLoad (95ms)
+			EditorAssembliesLoaded (14ms)
+		AwakeInstancesAfterBackupRestoration (85ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.17 seconds
+Refreshing native plugins compatible for Editor in 38.87 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7451 unused Assets / (7.0 MB). Loaded Objects now: 8405.
+Memory consumption went from 371.4 MB to 364.4 MB.
+Total: 41.681500 ms (FindLiveObjects: 1.738200 ms CreateObjectMapping: 0.978500 ms MarkObjects: 31.823000 ms  DeleteObjects: 5.822900 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 35.16 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7434 unused Assets / (6.6 MB). Loaded Objects now: 8405.
+Memory consumption went from 368.8 MB to 362.2 MB.
+Total: 288.783800 ms (FindLiveObjects: 9.801700 ms CreateObjectMapping: 2.328800 ms MarkObjects: 266.275400 ms  DeleteObjects: 8.521800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 30.79 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  4.558 seconds
+Domain Reload Profiling: 10842ms
+	BeginReloadAssembly (1266ms)
+		DisableScriptedObjects (96ms)
+		CreateAndSetChildDomain (353ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (69ms)
+	initialDomainReloadingComplete (614ms)
+	LoadAllAssembliesAndSetupDomain (4305ms)
+		LoadAssemblies (2621ms)
+		TypeCache.Refresh (63ms)
+		AnalyzeDomain (1160ms)
+			BuildScriptInfoCaches (1110ms)
+			ResolveRequiredComponents (27ms)
+	FinalizeReload (4563ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (7ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			BeforeProcessingInitializeOnLoad (564ms)
+			ProcessInitializeOnLoadAttributes (2070ms)
+			ProcessInitializeOnLoadMethodAttributes (543ms)
+			AfterProcessingInitializeOnLoad (69ms)
+			EditorAssembliesLoaded (8ms)
+		AwakeInstancesAfterBackupRestoration (103ms)
+Refreshing native plugins compatible for Editor in 23.89 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7449 unused Assets / (7.0 MB). Loaded Objects now: 8408.
+Memory consumption went from 368.2 MB to 361.2 MB.
+Total: 28.794000 ms (FindLiveObjects: 1.847400 ms CreateObjectMapping: 0.937100 ms MarkObjects: 18.734400 ms  DeleteObjects: 6.051500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 14.69 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.910 seconds
+Domain Reload Profiling: 5375ms
+	BeginReloadAssembly (717ms)
+		DisableScriptedObjects (42ms)
+		CreateAndSetChildDomain (136ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (38ms)
+	initialDomainReloadingComplete (257ms)
+	LoadAllAssembliesAndSetupDomain (1430ms)
+		LoadAssemblies (1257ms)
+		TypeCache.Refresh (18ms)
+		AnalyzeDomain (28ms)
+			ResolveRequiredComponents (18ms)
+	FinalizeReload (2914ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (343ms)
+			ProcessInitializeOnLoadAttributes (1330ms)
+			ProcessInitializeOnLoadMethodAttributes (366ms)
+			AfterProcessingInitializeOnLoad (52ms)
+			EditorAssembliesLoaded (8ms)
+		AwakeInstancesAfterBackupRestoration (78ms)
+Refreshing native plugins compatible for Editor in 15.68 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7449 unused Assets / (5.6 MB). Loaded Objects now: 8410.
+Memory consumption went from 370.1 MB to 364.4 MB.
+Total: 27.384900 ms (FindLiveObjects: 1.404800 ms CreateObjectMapping: 1.138800 ms MarkObjects: 18.028800 ms  DeleteObjects: 4.404500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 13.20 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.750 seconds
+Domain Reload Profiling: 6095ms
+	BeginReloadAssembly (756ms)
+		DisableScriptedObjects (49ms)
+		CreateAndSetChildDomain (134ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (46ms)
+	initialDomainReloadingComplete (270ms)
+	LoadAllAssembliesAndSetupDomain (2250ms)
+		LoadAssemblies (1357ms)
+		TypeCache.Refresh (25ms)
+		AnalyzeDomain (637ms)
+			BuildScriptInfoCaches (615ms)
+			ResolveRequiredComponents (17ms)
+	FinalizeReload (2752ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (7ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (348ms)
+			ProcessInitializeOnLoadAttributes (1241ms)
+			ProcessInitializeOnLoadMethodAttributes (322ms)
+			AfterProcessingInitializeOnLoad (42ms)
+			EditorAssembliesLoaded (5ms)
+		AwakeInstancesAfterBackupRestoration (67ms)
+Refreshing native plugins compatible for Editor in 16.09 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7449 unused Assets / (6.3 MB). Loaded Objects now: 8412.
+Memory consumption went from 381.1 MB to 374.8 MB.
+Total: 22.684000 ms (FindLiveObjects: 1.884000 ms CreateObjectMapping: 1.173900 ms MarkObjects: 14.766900 ms  DeleteObjects: 4.083600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 14.65 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.527 seconds
+Domain Reload Profiling: 6042ms
+	BeginReloadAssembly (644ms)
+		DisableScriptedObjects (33ms)
+		CreateAndSetChildDomain (118ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (54ms)
+	initialDomainReloadingComplete (261ms)
+	LoadAllAssembliesAndSetupDomain (1534ms)
+		LoadAssemblies (1211ms)
+		TypeCache.Refresh (22ms)
+		AnalyzeDomain (19ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (3531ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			BeforeProcessingInitializeOnLoad (413ms)
+			ProcessInitializeOnLoadAttributes (1705ms)
+			ProcessInitializeOnLoadMethodAttributes (432ms)
+			AfterProcessingInitializeOnLoad (47ms)
+			EditorAssembliesLoaded (6ms)
+		AwakeInstancesAfterBackupRestoration (97ms)
+Refreshing native plugins compatible for Editor in 15.23 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7449 unused Assets / (6.0 MB). Loaded Objects now: 8414.
+Memory consumption went from 384.6 MB to 378.6 MB.
+Total: 25.513300 ms (FindLiveObjects: 1.691300 ms CreateObjectMapping: 0.738300 ms MarkObjects: 16.764100 ms  DeleteObjects: 5.377400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 17.55 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.173 seconds
+Domain Reload Profiling: 5665ms
+	BeginReloadAssembly (700ms)
+		DisableScriptedObjects (37ms)
+		CreateAndSetChildDomain (121ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (34ms)
+	initialDomainReloadingComplete (255ms)
+	LoadAllAssembliesAndSetupDomain (1478ms)
+		LoadAssemblies (1229ms)
+		TypeCache.Refresh (17ms)
+		AnalyzeDomain (18ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (3177ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (7ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (417ms)
+			ProcessInitializeOnLoadAttributes (1469ms)
+			ProcessInitializeOnLoadMethodAttributes (377ms)
+			AfterProcessingInitializeOnLoad (49ms)
+			EditorAssembliesLoaded (5ms)
+		AwakeInstancesAfterBackupRestoration (86ms)
+Refreshing native plugins compatible for Editor in 17.86 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7449 unused Assets / (6.0 MB). Loaded Objects now: 8416.
+Memory consumption went from 386.6 MB to 380.6 MB.
+Total: 27.068700 ms (FindLiveObjects: 1.465200 ms CreateObjectMapping: 1.153900 ms MarkObjects: 18.595900 ms  DeleteObjects: 4.998700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 18.21 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.117 seconds
+Domain Reload Profiling: 5817ms
+	BeginReloadAssembly (719ms)
+		DisableScriptedObjects (45ms)
+		CreateAndSetChildDomain (127ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (39ms)
+	initialDomainReloadingComplete (318ms)
+	LoadAllAssembliesAndSetupDomain (1601ms)
+		LoadAssemblies (1332ms)
+		TypeCache.Refresh (20ms)
+		AnalyzeDomain (28ms)
+			ResolveRequiredComponents (18ms)
+	FinalizeReload (3120ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (8ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (388ms)
+			ProcessInitializeOnLoadAttributes (1407ms)
+			ProcessInitializeOnLoadMethodAttributes (377ms)
+			AfterProcessingInitializeOnLoad (46ms)
+			EditorAssembliesLoaded (6ms)
+		AwakeInstancesAfterBackupRestoration (96ms)
+Refreshing native plugins compatible for Editor in 19.55 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7449 unused Assets / (5.8 MB). Loaded Objects now: 8418.
+Memory consumption went from 389.2 MB to 383.3 MB.
+Total: 23.233000 ms (FindLiveObjects: 1.786700 ms CreateObjectMapping: 0.762900 ms MarkObjects: 15.561000 ms  DeleteObjects: 4.250200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-01T18:49:50.3810751Z
+  Time since last request: 168364.41552810001303 seconds.
+  importAddress: GUID: c213b206af9a4bef8c43f8f0f60cc31e - Path: Packages/com.unity.inputsystem/InputSystem/Editor/Dialog.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c213b206af9a4bef8c43f8f0f60cc31e - Path: Packages/com.unity.inputsystem/InputSystem/Editor/Dialog.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c213b206af9a4bef8c43f8f0f60cc31e' -> (Import Result ID: 'e00b097e74404dbeec9c9f4a29760aff') in 0.124 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5e82ec8e862492f3eb2a97b411a9f6e0 DependenciesID=fd79b157d07311dbc576e25dfb96cc6d StaticDependenciesID=fae4baad0e0577eedada306c562d40fe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-01T18:49:50.5279728Z
+  Time since last request: 0.0029041 seconds.
+  importAddress: GUID: 300b7142e085999449ce31eaec23b0a1 - Path: Assets/player/playermovment1.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 300b7142e085999449ce31eaec23b0a1 - Path: Assets/player/playermovment1.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 300b7142e085999449ce31eaec23b0a1' -> (Import Result ID: '1361051c16caa841af54f6a42106cba0') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=01454132ddf2a48f01268863f669504f DependenciesID=ef8518a5930e3540d935b5f0dab2dea5 StaticDependenciesID=b68dfddd2e661dac4d7d4db24a382ca1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.06 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.0 MB). Loaded Objects now: 8420.
+Memory consumption went from 374.7 MB to 371.8 MB.
+Total: 10.887400 ms (FindLiveObjects: 0.632200 ms CreateObjectMapping: 0.193900 ms MarkObjects: 9.011100 ms  DeleteObjects: 0.551900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-01T18:49:53.0862407Z
+  Time since last request: 2.525192 seconds.
+  importAddress: GUID: 5ad775c1fa5daf948b49836e8f4bcdab - Path: Assets/test ground/New Tile Palette.prefab - Importer: PreviewImporter
+Importing 'GUID: 5ad775c1fa5daf948b49836e8f4bcdab - Path: Assets/test ground/New Tile Palette.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5ad775c1fa5daf948b49836e8f4bcdab' -> (Import Result ID: 'd6241069b88f6ddb806eb40c989b2ff9') in 0.482 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=527f43aa18965f6b4d4b41bf18369d61 DependenciesID=1f576980ebe2347d47b24e9fc810eff7 StaticDependenciesID=288108d4dfd15c8a1a9f783bdb26313d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-01T18:49:53.6851009Z
+  Time since last request: 0.0935592 seconds.
+  importAddress: GUID: eab1e02a97ae3a5498f8980cb3e64595 - Path: Assets/test ground/Square 1.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: eab1e02a97ae3a5498f8980cb3e64595 - Path: Assets/test ground/Square 1.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: eab1e02a97ae3a5498f8980cb3e64595' -> (Import Result ID: 'f6af7f5ce21b7c18a41576249d8304a9') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0aad36595dd15b0371698a5fd9bfcd5c DependenciesID=3473cff525ad4c6392a25b82fde4ac9a StaticDependenciesID=e173e647bc1c8c02a5356d40bc102228 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-01T18:50:02.0153692Z
+  Time since last request: 8.2726516 seconds.
+  importAddress: GUID: 5ad775c1fa5daf948b49836e8f4bcdab - Path: Assets/test ground/New Tile Palette.prefab - Importer: PreviewImporter
+Importing 'GUID: 5ad775c1fa5daf948b49836e8f4bcdab - Path: Assets/test ground/New Tile Palette.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5ad775c1fa5daf948b49836e8f4bcdab' -> (Import Result ID: 'cd2bc940c0b8d53dc7604a5c65084158') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1648fa6ed031c918681e307026d38ca DependenciesID=b6419abaef486e72195653e0fe721d2a StaticDependenciesID=7600c925e7fd4a10321522ea8e4ee3f5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-01T18:50:02.982351Z
+  Time since last request: 0.9199036 seconds.
+  importAddress: GUID: 5ad775c1fa5daf948b49836e8f4bcdab - Path: Assets/test ground/New Tile Palette.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5ad775c1fa5daf948b49836e8f4bcdab - Path: Assets/test ground/New Tile Palette.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5ad775c1fa5daf948b49836e8f4bcdab' -> (Import Result ID: '560991d38ff7ce11846b24747b8c2fdb') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=003406e6f029658ff7a43ac56fbb7d93 DependenciesID=de68ef2eacc3611ca36e0b818dc97561 StaticDependenciesID=26dfd67350de783aedbcd8cdba803096 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 7.46 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.509 seconds
+Domain Reload Profiling: 4874ms
+	BeginReloadAssembly (639ms)
+		DisableScriptedObjects (62ms)
+		CreateAndSetChildDomain (156ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (200ms)
+	LoadAllAssembliesAndSetupDomain (1473ms)
+		LoadAssemblies (1227ms)
+		TypeCache.Refresh (20ms)
+		AnalyzeDomain (20ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (2512ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (305ms)
+			ProcessInitializeOnLoadAttributes (1166ms)
+			ProcessInitializeOnLoadMethodAttributes (336ms)
+			AfterProcessingInitializeOnLoad (40ms)
+			EditorAssembliesLoaded (5ms)
+		AwakeInstancesAfterBackupRestoration (70ms)
+Refreshing native plugins compatible for Editor in 19.71 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7449 unused Assets / (6.2 MB). Loaded Objects now: 8451.
+Memory consumption went from 391.5 MB to 385.3 MB.
+Total: 21.741700 ms (FindLiveObjects: 1.292100 ms CreateObjectMapping: 0.735300 ms MarkObjects: 14.879700 ms  DeleteObjects: 4.130700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 29.24 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  4.269 seconds
+Domain Reload Profiling: 8103ms
+	BeginReloadAssembly (732ms)
+		DisableScriptedObjects (40ms)
+		CreateAndSetChildDomain (142ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (48ms)
+	initialDomainReloadingComplete (272ms)
+	LoadAllAssembliesAndSetupDomain (2746ms)
+		LoadAssemblies (1495ms)
+		TypeCache.Refresh (48ms)
+		AnalyzeDomain (881ms)
+			BuildScriptInfoCaches (850ms)
+			ResolveRequiredComponents (23ms)
+	FinalizeReload (4273ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (551ms)
+			ProcessInitializeOnLoadAttributes (1977ms)
+			ProcessInitializeOnLoadMethodAttributes (485ms)
+			AfterProcessingInitializeOnLoad (55ms)
+			EditorAssembliesLoaded (5ms)
+		AwakeInstancesAfterBackupRestoration (81ms)
+Refreshing native plugins compatible for Editor in 20.24 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7449 unused Assets / (6.5 MB). Loaded Objects now: 8453.
+Memory consumption went from 399.3 MB to 392.9 MB.
+Total: 29.495200 ms (FindLiveObjects: 2.236800 ms CreateObjectMapping: 1.224800 ms MarkObjects: 19.354500 ms  DeleteObjects: 5.725400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 11.29 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.539 seconds
+Domain Reload Profiling: 7837ms
+	BeginReloadAssembly (942ms)
+		DisableScriptedObjects (50ms)
+		CreateAndSetChildDomain (159ms)
+	RebuildCommonClasses (42ms)
+	RebuildNativeTypeToScriptingClass (86ms)
+	initialDomainReloadingComplete (441ms)
+	LoadAllAssembliesAndSetupDomain (2783ms)
+		LoadAssemblies (2159ms)
+		TypeCache.Refresh (35ms)
+		AnalyzeDomain (47ms)
+			ResolveRequiredComponents (29ms)
+	FinalizeReload (3543ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (9ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (463ms)
+			ProcessInitializeOnLoadAttributes (1560ms)
+			ProcessInitializeOnLoadMethodAttributes (422ms)
+			AfterProcessingInitializeOnLoad (45ms)
+			EditorAssembliesLoaded (5ms)
+		AwakeInstancesAfterBackupRestoration (97ms)
+Refreshing native plugins compatible for Editor in 21.60 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7449 unused Assets / (6.8 MB). Loaded Objects now: 8455.
+Memory consumption went from 402.4 MB to 395.6 MB.
+Total: 29.498800 ms (FindLiveObjects: 2.050600 ms CreateObjectMapping: 1.359000 ms MarkObjects: 20.379300 ms  DeleteObjects: 4.672500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-01T19:09:29.0352717Z
+  Time since last request: 1165.94375730000002 seconds.
+  importAddress: GUID: 300b7142e085999449ce31eaec23b0a1 - Path: Assets/player/playermovment1.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 300b7142e085999449ce31eaec23b0a1 - Path: Assets/player/playermovment1.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 300b7142e085999449ce31eaec23b0a1' -> (Import Result ID: 'b7e8c925e6fb80dae02e1e8b96488756') in 1.575 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=19c82f128496cf3c94e3442c76e923c0 DependenciesID=4238d8a568244da558b9655984d03805 StaticDependenciesID=113345c4f4e06595b39e97085af188b8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.72 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 8455.
+Memory consumption went from 399.2 MB to 396.2 MB.
+Total: 413.045000 ms (FindLiveObjects: 8.658900 ms CreateObjectMapping: 1.331700 ms MarkObjects: 400.887000 ms  DeleteObjects: 1.652600 ms)
+
+Prepare: number of updated asset objects reloaded= 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-01T19:36:19.5577807Z
+  Time since last request: 1608.82503849999989 seconds.
+  importAddress: GUID: 38fef274e7efd0144927ba8eedf3ea80 - Path: Assets/DefaultVolumeProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 38fef274e7efd0144927ba8eedf3ea80 - Path: Assets/DefaultVolumeProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 38fef274e7efd0144927ba8eedf3ea80' -> (Import Result ID: 'f0b2eddf90cf30571f34efe2dd4f62b6') in 0.243 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=29646f4b0a6b952830e570b9c47524a9 DependenciesID=3e40d19eef300939c57f5ed1c2623402 StaticDependenciesID=aaab08ccdd0f5276423c982d7f265dd7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 17.59 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.677 seconds
+Domain Reload Profiling: 6094ms
+	BeginReloadAssembly (709ms)
+		DisableScriptedObjects (94ms)
+		CreateAndSetChildDomain (197ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (194ms)
+	LoadAllAssembliesAndSetupDomain (1474ms)
+		LoadAssemblies (1209ms)
+		TypeCache.Refresh (18ms)
+		AnalyzeDomain (20ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (3683ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (442ms)
+			ProcessInitializeOnLoadAttributes (1639ms)
+			ProcessInitializeOnLoadMethodAttributes (495ms)
+			AfterProcessingInitializeOnLoad (57ms)
+			EditorAssembliesLoaded (8ms)
+		AwakeInstancesAfterBackupRestoration (153ms)
+Refreshing native plugins compatible for Editor in 29.00 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7449 unused Assets / (6.3 MB). Loaded Objects now: 8476.
+Memory consumption went from 400.6 MB to 394.3 MB.
+Total: 37.753000 ms (FindLiveObjects: 3.153500 ms CreateObjectMapping: 1.349500 ms MarkObjects: 25.288000 ms  DeleteObjects: 6.679000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 37.11 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  5.335 seconds
+Domain Reload Profiling: 12147ms
+	BeginReloadAssembly (2062ms)
+		ExecutionOrderSort (4ms)
+		DisableScriptedObjects (247ms)
+		ReleaseScriptingObjects (6ms)
+		CreateAndSetChildDomain (531ms)
+	RebuildCommonClasses (42ms)
+	RebuildNativeTypeToScriptingClass (76ms)
+	initialDomainReloadingComplete (593ms)
+	LoadAllAssembliesAndSetupDomain (4033ms)
+		LoadAssemblies (2909ms)
+		TypeCache.Refresh (74ms)
+		AnalyzeDomain (976ms)
+			BuildScriptInfoCaches (942ms)
+			ResolveRequiredComponents (20ms)
+	FinalizeReload (5340ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (9ms)
+			InitializePlatformSupportModulesInManaged (15ms)
+			BeforeProcessingInitializeOnLoad (613ms)
+			ProcessInitializeOnLoadAttributes (2601ms)
+			ProcessInitializeOnLoadMethodAttributes (626ms)
+			AfterProcessingInitializeOnLoad (75ms)
+			EditorAssembliesLoaded (8ms)
+		AwakeInstancesAfterBackupRestoration (128ms)
+Refreshing native plugins compatible for Editor in 29.02 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7449 unused Assets / (6.0 MB). Loaded Objects now: 8478.
+Memory consumption went from 410.7 MB to 404.7 MB.
+Total: 40.781200 ms (FindLiveObjects: 3.186500 ms CreateObjectMapping: 2.179200 ms MarkObjects: 28.533600 ms  DeleteObjects: 5.681300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 14.45 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8478.
+Memory consumption went from 407.4 MB to 404.4 MB.
+Total: 16.254200 ms (FindLiveObjects: 0.850500 ms CreateObjectMapping: 0.236200 ms MarkObjects: 13.939600 ms  DeleteObjects: 0.700700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+Curl error 42: Callback aborted
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
